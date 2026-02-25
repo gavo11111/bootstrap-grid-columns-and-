@@ -1,0 +1,7 @@
+body,
+.container,
+.row,
+.card,
+.carousel {
+  overflow: visible !important;
+}
